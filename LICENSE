@@ -1,0 +1,44 @@
+The patched font files in fonts/ are a derivative work combining two sources,
+each with its own terms.
+
+--------------------------------------------------------------------------
+1. Base font — NK57 Monospace, by Ray Larabie (Typodermic Fonts)
+--------------------------------------------------------------------------
+
+CC0 1.0 Universal (Public Domain Dedication). Quoting the license string
+embedded in the font's own name table:
+
+  "This font has been released under a no rights reserved Creative Commons
+   Zero license. Please do not ask permission to do anything with these
+   fonts. Whatever you want to do with this font, the answer will be yes.
+   To the extent possible under law, Raymond Larabie has waived all
+   copyright and related or neighboring rights to this font."
+
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+--------------------------------------------------------------------------
+2. Added glyphs — Nerd Fonts (https://github.com/ryanoasis/nerd-fonts)
+--------------------------------------------------------------------------
+
+The Nerd Fonts *patcher* is MIT-licensed. The glyphs it merges in are drawn
+from several upstream icon sets, and each retains its own license — these
+are NOT uniformly CC0. Among them:
+
+  Font Awesome        CC BY 4.0
+  Material Design     Apache 2.0 / SIL OFL 1.1
+  Octicons            MIT
+  Codicons            CC BY 4.0
+  Devicons            MIT
+  Font Logos          MIT
+  Weather Icons       SIL OFL 1.1
+  Powerline / Extra   MIT
+  IEC Power Symbols   public domain / CC0
+
+See the Nerd Fonts repository for the authoritative per-set licensing:
+https://github.com/ryanoasis/nerd-fonts#license
+
+--------------------------------------------------------------------------
+
+In short: the letterforms are public domain, the icons are not. Redistribution
+is fine, but attribution obligations from the icon sets (notably the CC BY 4.0
+ones) travel with these files.
